@@ -1,7 +1,7 @@
 # Introducción
 En esta wiki se ubicará lo necesario para las pruebas del TERCER ejercicio.
 
-Ejercicio desarrollado por : Jose Francisco Gómez-Calcerrada Álvarez Miguel Gómez Gómez-Lobo
+Ejercicio desarrollado por : ``Jose Francisco Gómez-Calcerrada Álvarez Miguel Gómez Gómez-Lobo``
 
 # Enunciado del Ejercicio
 *ET.02.00 Problema Segundo Trabajo Teórico*
