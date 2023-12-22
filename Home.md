@@ -23,9 +23,11 @@ flujo del programa.
 pantalla en las clases de la lógica de dominio)
 
 # Problemas a tratar
-1) [Escribir el código que se identifique en base al anterior enunciado.]()
-2) [Identificar las variables a probar del código e identificar sus valores de prueba.]()
-3) [Calcular el número máximo de casos de prueba y hacer dos conjuntos de prueba (each use y pairwaise).]()
-4) [Realizar un conjunto de prueba para alcanzar la cobertura de decisiones.]()
-5) [Realizar un conjunto de prueba para alcanzar la cobertura MC/DC.]()
+En el enunciado se nos enumeran varios puntos a elaborar, nosotros los hemos resumido en 5 apartados:
+
+1) [Escribir el código que se identifique en base al anterior enunciado.](https://github.com/mgomez20code/ISO2-2023-BC05-Testing-P1/wiki/1.-C%C3%B3digo)
+2) [Identificar las variables a probar del código e identificar sus valores de prueba.](https://github.com/mgomez20code/ISO2-2023-BC05-Testing-P1/wiki/2.-Variables-a-probar)
+3) [Calcular el número máximo de casos de prueba y hacer dos conjuntos de prueba (each use y pairwaise).](https://github.com/mgomez20code/ISO2-2023-BC05-Testing-P1/wiki/3.-Conjuntos-de-prueba)
+4) [Realizar un conjunto de prueba para alcanzar la cobertura de decisiones.](https://github.com/mgomez20code/ISO2-2023-BC05-Testing-P1/wiki/4.-Cobertura-de-decisiones)
+5) [Realizar un conjunto de prueba para alcanzar la cobertura MC/DC.](https://github.com/mgomez20code/ISO2-2023-BC05-Testing-P1/wiki/5.-Cobertura-MC-DC)
 
